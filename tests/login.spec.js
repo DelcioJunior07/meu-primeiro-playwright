@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { LoginPage } from './pages/LoginPage.js';
+import { LoginPage } from './Pages/LoginPage.js';
 import { ProdutosPage } from './Pages/ProdutosPage.js';
 import { CheckoutPage } from './Pages/CheckoutPage.js';
 
