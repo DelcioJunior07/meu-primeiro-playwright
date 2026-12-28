@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { LoginPage } from './pages/LoginPage.js';
-import { ProdutosPage } from './pages/ProdutosPage.js';
-import { CheckoutPage } from './pages/CheckoutPage.js';
+import { ProdutosPage } from './Pages/ProdutosPage.js';
+import { CheckoutPage } from './Pages/CheckoutPage.js';
 
 test.describe('Login', () => {
   test.beforeEach(async ({ page }) => {
